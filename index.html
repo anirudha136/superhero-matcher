@@ -335,7 +335,7 @@
         });
 
         function showResult(key, userName) {
-            const hero = superheroes[key] || superheroes['optimist-loyalty-diplomatic']; // Default fallback
+            const hero = superheroes[key]; // Default fallback
             
             document.getElementById('loading').style.display = 'none';
             document.getElementById('resultContainer').style.display = 'block';
@@ -354,3 +354,4 @@
     </script>
 </body>
 </html>
+
